@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>forsakenstudioz apps</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Free apps for Android, Windows, Linux and macOS by forsakenstudioz. See what each one does, then download it or read the code on GitHub.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#apps">Skip to the apps</a>
+<header id="top">
+  <nav aria-label="Main">
+    <a class="brand" href="#top">forsakenstudioz</a>
+    <span><a href="#apps">Apps</a><a href="#install">Installing</a><a href="https://github.com/forsakenstudioz">GitHub</a></span>
+  </nav>
+  <div class="intro">
+    <h1>Free apps for your phone and PC</h1>
+    <p>Notifications that rain down your lock screen, music that stays in sync, tools that tidy up your files. Pick an icon to see what it does.</p>
+    <a class="btn main" href="#apps">See all the apps</a>
+  </div>
+  <div id="pile" aria-label="App icons"></div>
+</header>
+<main>
+  <section id="apps" class="wrap">
+    <h2>Which device is it for?</h2>
+    <div id="chips" role="group" aria-label="Filter by device"></div>
+    <div id="index" aria-live="polite"></div>
+  </section>
+  <div id="details"></div>
+  <section id="install">
+    <div class="wrap">
+      <h2>Installing for the first time</h2>
+      <div class="how">
+        <div><h3>Android</h3><p>Open the release page on your phone and tap the <b>.apk</b> file. Android asks you to allow “Install unknown apps” for your browser the first time. On Xiaomi, Redmi and similar phones, also turn on Autostart for apps that wait for notifications.</p></div>
+        <div><h3>Windows</h3><p>Pick the <b>Setup .exe</b> to install, or a portable file to run it straight away. If Windows says “Windows protected your PC”, that’s because the apps aren’t code-signed: choose More info, then Run anyway.</p></div>
+        <div><h3>Linux and macOS</h3><p>Make an <b>.AppImage</b> executable, then double-click it. Unpack a <b>.tar.gz</b> or <b>.zip</b> and run the app inside. On a Mac, right-click the app and choose Open the first time.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="big" href="https://github.com/forsakenstudioz">github.com/forsakenstudioz</a>
+  <p>Found a bug or want a feature? Open an issue on that app’s GitHub page.</p>
+  <p class="small">Some app pictures are drawings with sample content. © forsakenstudioz. These are independent projects, not affiliated with Samsung, Xiaomi, Google, Telegram, Notepad++, Mozilla or Udemy. Only download videos and courses you have the right to save.</p>
+  <a href="#top">Back to top</a>
+</footer>
+<nav id="dock" aria-label="Jump to an app"></nav>
+<noscript><p class="wrap">This page needs JavaScript to list the apps. You can also find them all at <a href="https://github.com/forsakenstudioz">github.com/forsakenstudioz</a>.</p></noscript>
+<script src="lenis.min.js"></script>
+<script src="projects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
