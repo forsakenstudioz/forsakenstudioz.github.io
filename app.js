@@ -87,6 +87,25 @@ const inView = new IntersectionObserver(es => es.forEach(e => {
 }), { rootMargin: '-50% 0px -50% 0px' });
 $$('article').forEach(a => inView.observe(a));
 
+// Name above the icon under the mouse (or keyboard focus). It sits outside the dock,
+// because the dock scrolls sideways and would cut it off.
+const tip = document.body.appendChild(document.createElement('div'));
+tip.id = 'tip'; tip.setAttribute('aria-hidden', 'true');
+let tipFor = null;
+const showTip = a => {
+  tipFor = a; tip.classList.toggle('on', !!a);
+  if (!a) return;
+  tip.textContent = a.getAttribute('aria-label');
+  const r = a.getBoundingClientRect(), half = tip.offsetWidth / 2 + 8;
+  tip.style.left = Math.max(half, Math.min(document.documentElement.clientWidth - half, r.left + r.width / 2)) + 'px';
+  tip.style.top = dock.getBoundingClientRect().top - 10 + 'px';
+};
+dock.addEventListener('pointerover', e => { if (e.pointerType === 'mouse') showTip(e.target.closest('a')); });
+dock.addEventListener('pointerleave', () => showTip(null));
+dock.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) showTip(e.target); });
+dock.addEventListener('focusout', () => showTip(null));
+dock.addEventListener('scroll', () => tipFor && showTip(tipFor));
+
 // ---- Falling icons: circles with gravity that bump, settle and can be thrown ----
 const pile = $('#pile');
 let W, H, S, R;
