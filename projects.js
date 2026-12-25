@@ -423,29 +423,5 @@ const PROJECTS = [
   ],
   "repo": "https://github.com/forsakenstudioz/Comment_out",
   "pic": "<pre class=\"code\">&lt;h1&gt;News&lt;/h1&gt;\n<s>&lt;!-- &lt;div class=\"banner\"&gt;\n     Subscribe now!\n&lt;/div&gt; --&gt;</s>\n&lt;p&gt;The story you came\n   to read.&lt;/p&gt;</pre>"
- },
- {
-  "id": "new-mobile",
-  "name": "New Mobile",
-  "c": "#c9cdc4",
-  "on": [
-   "Hardware"
-  ],
-  "needs": "In design",
-  "tag": "A small Android phone, built from scratch",
-  "icon": [
-   "#4b5148",
-   "<rect x=\"37\" y=\"27\" width=\"34\" height=\"54\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M49 71h10\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/>"
-  ],
-  "text": "A 4G Android phone about the size of a Nokia E7, on a custom circuit board built around the Quectel SC668S module.",
-  "feats": [
-   "About 124 × 62 × 13.6 mm",
-   "Snapdragon 665 class processor",
-   "Custom board design"
-  ],
-  "note": "This one is still on the drawing board, so there’s nothing to download yet.",
-  "links": [],
-  "repo": "https://github.com/forsakenstudioz/New-Mobile",
-  "pic": "<svg class=\"plan\" viewBox=\"0 0 330 330\" role=\"img\" aria-label=\"Drawing of the phone, 62 mm wide, 124 mm tall and 13.6 mm thick\"><g fill=\"none\" stroke=\"#1b1d1a\" stroke-width=\"2.5\"><rect x=\"70\" y=\"36\" width=\"124\" height=\"248\" rx=\"16\" fill=\"#fff\"/><rect x=\"80\" y=\"58\" width=\"104\" height=\"196\" rx=\"4\"/><path d=\"M118 270h28M120 47h24\"/><rect x=\"240\" y=\"36\" width=\"27\" height=\"248\" rx=\"8\" fill=\"#fff\"/><path d=\"M267 90h4v34h-4\"/><path stroke-width=\"1.5\" d=\"M70 304h124M70 298v12M194 298v12M46 36v248M40 36h12M40 284h12M240 304h27M240 298v12M267 298v12\"/></g><g font-size=\"14\" fill=\"#1b1d1a\" text-anchor=\"middle\"><text x=\"132\" y=\"325\">62 mm</text><text x=\"253\" y=\"325\">13.6 mm</text><text transform=\"translate(36 160) rotate(-90)\">124 mm</text></g></svg>"
  }
 ];
