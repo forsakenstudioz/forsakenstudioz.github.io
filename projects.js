@@ -423,5 +423,108 @@ const PROJECTS = [
   ],
   "repo": "https://github.com/forsakenstudioz/Comment_out",
   "pic": "<pre class=\"code\">&lt;h1&gt;News&lt;/h1&gt;\n<s>&lt;!-- &lt;div class=\"banner\"&gt;\n     Subscribe now!\n&lt;/div&gt; --&gt;</s>\n&lt;p&gt;The story you came\n   to read.&lt;/p&gt;</pre>"
+ },
+ {
+  "id": "musiri",
+  "name": "Musiri",
+  "c": "#8e2de0",
+  "on": [
+   "Browser",
+   "Windows"
+  ],
+  "needs": "Any browser, Windows",
+  "tag": "Chat, calls, videos and live streams in one app",
+  "icon": [
+   "#8e2de0",
+   "<path d=\"M36 32h36a8 8 0 0 1 8 8v20a8 8 0 0 1-8 8H55L42 79V68h-6a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8z\"/><path fill=\"#8e2de0\" d=\"M49 41l15 9-15 9z\"/>"
+  ],
+  "text": "A place for your community. Make a server with channels, talk to friends, post videos, go live and even open a shop, without switching between apps.",
+  "feats": [
+   "Channels, direct messages, reactions and file sharing",
+   "Voice and video calls with screen sharing, for up to 25 people",
+   "Videos with comments, playlists and stats for each one",
+   "Live streams with chat, a viewer count and saved replays",
+   "Two-step login, blocking, reports and an admin page"
+  ],
+  "note": "Still being tested, so it isn’t open to everyone yet. An Android app is planned.",
+  "links": [],
+  "repo": "",
+  "pic": "<div class=\"chat\"><p>Are we still on for tonight?</p><p class=\"me\">Yes, going live at 8</p><p>I’ll bring everyone from #music</p><p class=\"me\">Calling you now</p></div>"
+ },
+ {
+  "id": "laglens",
+  "name": "LagLens",
+  "c": "#0f6fa8",
+  "on": [
+   "Windows",
+   "Android"
+  ],
+  "needs": "Windows, with an Android companion app",
+  "tag": "Find out why your online game lags",
+  "icon": "laglens.png",
+  "text": "A small Windows tray app that watches your connection and your PC while you play, then tells you in plain words which one caused the lag.",
+  "feats": [
+   "Checks your router, your internet and the game’s own server every second",
+   "Tracks FPS, stutters, temperatures, and processor and graphics load",
+   "Sorts every laggy moment into network, PC or both",
+   "Never touches the game: no driver, no overlay, nothing injected",
+   "See it all on your phone, or check the phone’s own Wi-Fi"
+  ],
+  "note": "Not open for download yet.",
+  "links": [],
+  "repo": "",
+  "pic": "<div class=\"card\"><h4>Why did it lag?</h4><div class=\"row\"><span>Internet ping</span><i>18 ms, good</i></div><div class=\"row on\"><span>Packet loss</span><i>2.3%, poor</i></div><div class=\"row\"><span>Frame rate</span><i>144 FPS, good</i></div><div class=\"row on\"><span>Likely cause</span><i>Your Wi-Fi</i></div></div>"
+ },
+ {
+  "id": "watchcount",
+  "name": "WatchCount",
+  "c": "#c4245c",
+  "on": [
+   "Android"
+  ],
+  "needs": "Android 11+",
+  "tag": "See how many reels you really watch",
+  "icon": [
+   "#c4245c",
+   "<path fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" d=\"M41 32h26a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6H41a6 6 0 0 1-6-6V38a6 6 0 0 1 6-6z\"/><path d=\"M49 45l14 9-14 9z\"/>"
+  ],
+  "text": "Counts the Instagram reels and posts, YouTube videos and Shorts you go through, and how long you spend on them. A floating counter goes up live while you scroll.",
+  "feats": [
+   "Every swipe counts, even quick skips, and swiping back doesn’t count twice",
+   "YouTube videos are listed with their titles",
+   "Seven-day charts of your time in each app",
+   "Alerts after a number of reels or minutes you choose"
+  ],
+  "note": "Everything stays on the phone: the app has no internet permission. Not open for download yet.",
+  "links": [],
+  "repo": "",
+  "pic": "<div class=\"card\"><h4>Today</h4><div class=\"row on\"><span>Reels</span><i>86</i></div><div class=\"row\"><span>Shorts</span><i>31</i></div><div class=\"row\"><span>YouTube videos</span><i>4</i></div><div class=\"row\"><span>Time spent</span><i>1 h 12 min</i></div></div>"
+ },
+ {
+  "id": "group-4",
+  "name": "Group 4 Study Hub",
+  "c": "#1f7a5c",
+  "on": [
+   "Windows",
+   "Browser"
+  ],
+  "needs": "A computer with Python",
+  "tag": "An offline study app for TNPSC Group 4",
+  "icon": [
+   "#1f7a5c",
+   "<path d=\"M30 36c9-3 17-2 22 3v35c-5-5-13-6-22-3zM78 36c-9-3-17-2-22 3v35c5-5 13-6 22-3z\"/>"
+  ],
+  "text": "Turns your own study videos and PDFs into one organised place to learn, with a lesson and a checklist ready for each day.",
+  "feats": [
+   "Practice tests made from your own test PDFs, up to a full 200-question mock",
+   "Extra training on your weak topics",
+   "A study library sorted by unit, where you can highlight and write on PDFs",
+   "Daily plan, syllabus, saved notes and progress tracking",
+   "Open it on your phone over the same Wi-Fi, protected by a PIN"
+  ],
+  "note": "Your progress stays on your computer. Not open for download yet.",
+  "links": [],
+  "repo": "",
+  "pic": "<div class=\"card\"><h4>Today</h4><div class=\"row on\"><span>Next lesson</span><i>Unit 3</i></div><div class=\"row\"><span>Practice test</span><i>25 questions</i></div><div class=\"row\"><span>Revise weak topics</span><i>10 minutes</i></div><div class=\"row\"><span>Read and highlight</span><i>4 pages</i></div></div>"
  }
 ];
