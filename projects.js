@@ -470,9 +470,14 @@ const PROJECTS = [
    "Never touches the game: no driver, no overlay, nothing injected",
    "See it all on your phone, or check the phone’s own Wi-Fi"
   ],
-  "note": "Not open for download yet.",
-  "links": [],
-  "repo": "",
+  "note": "Windows asks for administrator permission once when it installs. The phone app, LagLens-Phone.apk, is on the same release page.",
+  "links": [
+   [
+    "Download for Windows",
+    "https://github.com/forsakenstudioz/LagLens/releases/latest"
+   ]
+  ],
+  "repo": "https://github.com/forsakenstudioz/LagLens",
   "pic": "<div class=\"card\"><h4>Why did it lag?</h4><div class=\"row\"><span>Internet ping</span><i>18 ms, good</i></div><div class=\"row on\"><span>Packet loss</span><i>2.3%, poor</i></div><div class=\"row\"><span>Frame rate</span><i>144 FPS, good</i></div><div class=\"row on\"><span>Likely cause</span><i>Your Wi-Fi</i></div></div>"
  },
  {
